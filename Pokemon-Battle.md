@@ -1,4 +1,7 @@
 ## NOTE
+### MonoBehaviour.OnRenderImage(RenderTexture,RenderTexture)
+> Unity calls after a Camera has finished rendering, that allows you to modify the Camera's final image.
+
 ### Graphics.Blit
 > Copies source texture into destination render texture with a shader.
 
