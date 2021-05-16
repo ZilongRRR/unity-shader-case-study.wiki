@@ -10,6 +10,9 @@
 ### Screen Transition
 * Cutoff
 
+### UNITY_UV_STARTS_AT_TOP
+> 判斷螢幕座標原點是在左上還是右上，不同平台可能會造成效果是顛倒
+
 
 #### REF
 * [Unity Documentation | Graphics.Blit](https://docs.unity3d.com/ScriptReference/Graphics.Blit.html)
